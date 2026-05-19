@@ -1,3 +1,4 @@
+import { FaWhatsapp } from "react-icons/fa6";
 import profile from "../assets/Profil-SB.png";
 import { FaDownload, FaGithub, FaFacebook, FaLinkedin } from "react-icons/fa";
 
@@ -47,7 +48,7 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-col md:flex-row items-center gap-4 justify-center md:justify-start">
-          <a href="/CV-Vatsy.pdf" download="CV-Vatsy.pdf">
+          <a href="/Vatsy-CV.pdf" download="CV-Vatsy.pdf">
             <button 
           className="
             group relative
@@ -80,9 +81,18 @@ export default function Hero() {
           md:relative md:top-50 md:left-80 
           lg:top-50 lg:left-155 
            text-white">
-          <a className={iconStyle}><FaGithub size={22} /></a>
-          <a className={iconStyle}><FaLinkedin size={22} /></a>
-          <a className={iconStyle}><FaFacebook size={22} /></a>
+          <a href="https://github.com/VatsyRamanantsoa" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaGithub size={22} />
+          </a>
+          <a href="" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaLinkedin size={22} />
+          </a>
+          <a href="https://www.facebook.com/vatsy.ramanantsoa.9/" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaFacebook size={22} />
+          </a>
+          <a href="https://wa.me/261349988809" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaWhatsapp size={22} />
+          </a>
         </div>
       </div>
 
