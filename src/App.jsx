@@ -7,7 +7,7 @@ import Projets from "./components/Projet"
 
 function App() {
   return (
-    <div className="bg-[#0f172a] min-h-screen">
+    <div >
        
       <Navbar />
       <Hero />
