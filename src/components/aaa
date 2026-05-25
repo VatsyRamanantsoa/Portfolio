@@ -1,0 +1,1131 @@
+voici tous mes page dit moi ce que je doit corrige pour que la partie blanc a droit sur le mode phone disparait
+je veut que tu corrige directement mon code sans change le design et le style et si c'est possible je veut que le regle dans le app.jsx
+
+import { FaGraduationCap, FaAward } from "react-icons/fa";
+
+export default function About() {
+  return (
+    <section 
+      id="apropos"
+            className="min-h-screen flex items-center justify-center text-white py-20 px-4 md:px-8  relative overflow-hidden"
+
+    >
+
+      
+
+      <div className="max-w-6xl mx-5 relative z-10 text-left  mt-8 lg:mr-45">
+
+        {/* ===== TITRE ALIGNÉ À GAUCHE ===== */}
+        <div className="mb-16">
+          <h2 className="text-2xl lg:text-5xl md:text-4xl font-bold text-white leading-tight">
+            À propos <span className="text-indigo-400">de moi</span>
+          </h2>
+
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-indigo-600 mt-4 md:ml-0 sm:ml-0 rounded-full"></div>
+
+          <p className="
+          text-gray-300 
+            text-sm  md:text-xl 
+            
+            mt-5"
+            >
+            Developpeur fullstack  par la création
+            d’interfaces modernes, intuitives et performantes.
+          </p>
+         
+          
+        </div>
+
+        {/* ===== GRID PRINCIPAL ===== */}
+        <div className="grid max-w-90 ml-3 
+                lg:grid-cols-2 md:min-w-200 
+                lg:min-w-323 lg:min-h-130 
+                lg:ml-2 gap-20 
+                bg-slate-800/70 backdrop-blur-md 
+                border border-white/10 
+                rounded-2xl p-8 
+                group-hover:scale-110 
+                transition-transform duration-300">                       
+
+          {/* ===== EDUCATION ===== */}
+             <div className="lg:ml-5">
+            
+            {/* Card Header */}
+            <div className="flex items-center gap-4 mb-8 pb-6 border-b border-white/5">
+              <div className="p-3 rounded-2xl bg-indigo-500/40 text-indigo-400 ring-1 ring-indigo-500/20 group-hover:scale-110 transition-transform duration-300">
+                <FaGraduationCap size={24} />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white">Education</h3>
+                
+              </div>
+            </div>
+
+            {/* Timeline Content */}
+            <div className="space-y-10">
+              
+              {/* Item 1 */}
+              <div className="relative pl-6 border-l-2 border-indigo-500 hover:border-indigo-500 transition-colors duration-300">
+                <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-indigo-500 shadow-[0_0_10px_rgba(99,102,241,0.5)]"></span>
+                <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-2">
+                  <h4 className="text-lg font-semibold text-white">Licence 3 en Informatique</h4>
+                  <span className="text-xs font-mono text-indigo-400 bg-indigo-600/40 px-1 py-1 rounded ">2023 - 2024</span>
+                </div>
+                <p className="text-slate-300 text-sm font-medium tracking-wide">
+                    EMIT <span className="mx-2 text-indigo-400">|</span> Fianarantsoa
+                </p>
+                <p className="text-slate-500 text-xs mt-1">Développement d'Application Internet & Intranet</p>
+              </div>
+
+              {/* Item 2 */}
+              <div className="relative pl-6 border-l-2 border-indigo-500 hover:border-indigo-500 transition-colors duration-300">
+                <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-indigo-500 shadow-[0_0_10px_rgba(99,102,241,0.5)]"></span>
+                
+                <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-1">
+                  <h4 className="text-lg font-semibold text-white">Licence 2 en Informatique</h4>
+                  <span className="text-xs font-mono text-indigo-400 bg-indigo-600/40 px-1 py-1 rounded">2024 - 2025</span>
+                </div>
+                <p className="text-slate-300 text-sm font-medium tracking-wide">
+                    EMIT <span className="mx-2 text-indigo-400">|</span> Fianarantsoa
+                  </p>
+                <p className="text-slate-500 text-xs mt-1">Développement d'Application Internet & Intranet</p>
+              </div>
+
+              {/* Item 3 */}
+              <div className="relative pl-6 border-l-2 border-indigo-500 hover:border-indigo-500 transition-colors duration-300">
+                <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-indigo-500 shadow-[0_0_10px_rgba(99,102,241,0.5)]"></span>
+              
+               <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-1">
+                <h4 className="text-lg font-semibold text-white">
+                  Licence 1 en Informatique
+                </h4>
+
+                <span className="text-xs font-mono text-indigo-400 bg-indigo-600/40 px-1 py-1 rounded">
+                  2023 - 2024
+                </span>
+              </div>
+
+                <p className="mt-2 text-slate-300 text-sm font-medium tracking-wide">
+                  EMIT <span className="mx-2 text-indigo-400">|</span> Fianarantsoa
+                </p>
+                <p className="text-slate-500 text-xs mt-1">Développement d'Application Internet & Intranet</p>
+
+
+              </div>
+
+            </div>
+          </div>
+
+          {/* ===== FORMATIONS ===== */}
+           <div >
+            
+            {/* Card Header */}
+            <div className="flex items-center gap-4 mb-8 pb-6 border-b border-white/5">
+              <div className="p-3 rounded-2xl bg-cyan-600/40 text-cyan-400 ring-1 ring-cyan-500/20 group-hover:scale-110 transition-transform duration-300">
+                <FaAward size={24} />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white">Expériences & Formations</h3>
+               
+              </div>
+            </div>
+
+            {/* Timeline Content */}
+            <div className="space-y-10">
+              
+              {/* Item 1 */}
+              <div className="relative pl-6 min-h-18 border-l-2 border-cyan-500/20 hover:border-cyan-500 transition-colors duration-300">
+                <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-cyan-500 shadow-[0_0_10px_rgba(6,182,212,0.5)]"></span>
+                <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-1">
+                  <h4 className="text-lg font-semibold text-white">Formation Java EE</h4>
+                  <span className="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2 py-1 rounded">Février 2026</span>
+                </div>
+                <p className="text-slate-300 text-sm font-medium">ODC Fianarantsoa</p>
+                 
+              </div>
+
+              {/* Item 2 */}
+              <div className="relative pl-6 border-l-2 border-cyan-500/20 hover:border-cyan-500 transition-colors duration-300">
+                <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-cyan-500/50"></span>
+                <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-1">
+                  <h4 className="text-lg font-semibold text-white">Formation Backend</h4>
+                  <span className="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2 py-1 rounded">Septembre 2025</span>
+                </div>
+                <p className="text-slate-300 text-sm font-medium">ODC Fianarantsoa</p>
+                <div className="flex gap-2 mt-2">
+                   <span className="text-[10px] uppercase tracking-wider text-slate-400 border border-slate-700 px-1.5 py-0.5 rounded">Node.js</span>
+                   <span className="text-[10px] uppercase tracking-wider text-slate-400 border border-slate-700 px-1.5 py-0.5 rounded">Express</span>
+                </div>
+              </div>
+              <div className="relative pl-6 border-l-2 border-cyan-500/20 hover:border-cyan-500 transition-colors duration-300">
+                <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-cyan-500/50"></span>
+                <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-1">
+                  <h4 className="text-lg font-semibold text-white">Formation  sur l'arhitecture du cloud</h4>
+                  <span className="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2 py-1 rounded">Mai 2026</span>
+                </div>
+                <p className="text-slate-300 text-sm font-medium">ODC Fianarantsoa</p>
+                <div className="flex gap-2 mt-2">
+                   <span className="text-[10px] uppercase tracking-wider text-slate-400 border border-slate-700 px-1.5 py-0.5 rounded">AWS</span>
+                   
+                </div>
+              </div>
+
+              {/* Item 3 */}
+             {/* Item 3 */}
+          <div className="relative pl-6 border-l-2 border-cyan-500/20 hover:border-cyan-500 transition-colors duration-300">
+            <span className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-900 border-2 border-cyan-500/30"></span>
+            <div className="flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-start mb-1">
+              <h4 className="text-lg font-semibold text-white">Stage Développeur Web</h4>
+              <span className="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-2 py-1 rounded">Juillet - Août 2025</span>
+            </div>
+            <p className="text-slate-300 text-sm font-medium">INSTAT Toliara</p>
+            <p className="text-slate-500 text-xs mt-1 mb-2">
+              Développement d'une application web de collecte de données
+            </p>
+
+            {/* Tech Stack Badges */}
+            <div className="flex flex-wrap gap-2 mb-2">
+              <span className="text-xs bg-slate-800 text-cyan-300 px-2 py-1 rounded-md border border-slate-700">Express.js</span>
+              <span className="text-xs bg-slate-800 text-cyan-300 px-2 py-1 rounded-md border border-slate-700">React.js</span>
+              <span className="text-xs bg-slate-800 text-cyan-300 px-2 py-1 rounded-md border border-slate-700">MySQL</span>
+            </div>
+
+            {/* Lien Certification */}
+
+</div>
+
+
+            </div>
+          </div>
+
+        </div>
+
+        
+        
+
+      </div>
+
+      
+    </section>
+  )
+}
+
+
+
+import { FaPhone, FaMapMarker, FaEnvelope, FaMapMarked, FaMapMarkedAlt, FaMagento, FaMailchimp, FaPaperPlane, FaLinkedin, FaGithub, FaFacebook } from "react-icons/fa";
+import { FaCircleCheck } from "react-icons/fa6";
+import Cert_1fc5e2588f1e from "../assets/Certificat.png"; // Ajustez le chemin selon votre structure
+
+const certificatesData = [
+    {
+        title: "JavaScript (Intermédiaire)",
+        from: "HackerRank",
+        date: "Mar 2026",
+        link: "https://www.hackerrank.com/certificates/1fc5e2588f1e",
+        img: Cert_1fc5e2588f1e
+    },
+];
+
+export default function Certification() {
+  return (
+    <section 
+      id="certification"
+      className="min-h-screen flex flex-col  py-20 px-4 sm:px-6 lg:px-8 "
+    >
+      <div className="max-w-7xl mx-auto flex-1">
+        <h1 className="section-title text-4xl md:text-5xl font-bold  text-white mb-16">
+          CERTIFICATION 
+        </h1>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {
+            certificatesData.map((certificate, index) => {
+              return (
+                <div key={index} className="group p-5 bg-black/30 rounded-xl border border-white/10 hover:border-cyan-500/30 transition-all duration-300">
+                  <div className="relative mb-7">
+                    <img
+                      src={certificate.img}
+                      alt={certificate.title}
+                      className="relative shadow-2xl shadow-gray-900 w-full h-auto rounded-lg"
+                    />
+                    <a
+                      href={certificate.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="absolute bottom-0 right-0 flex items-center justify-center 
+                      rounded-full px-3 py-1 bg-gray-800 shadow-md text-white translate-y-[-20px]
+                      md:opacity-0 md:translate-y-0 translate-x-[-12px]
+                      transition-all duration-300
+                      group-hover:opacity-100
+                      sm:group-hover:translate-y-[-20px]
+                      group/item hover:bg-cyan-600"
+                    >
+                      <span className="font-bold text-sm max-w-0 max-lg:mx-2 max-lg:max-w-full overflow-hidden whitespace-nowrap transition-all duration-300 group-hover/item:mx-2 group-hover/item:max-w-[120px]">Vérifié</span>
+                      <FaCircleCheck className="text-teal-500 ml-1" size={17} />
+                    </a>
+                  </div>
+                  <h2 className="text-white font-extrabold text-[19px] mb-2">{certificate.title}</h2>
+                  <h2 className="text-slate-400 text-sm">
+                    <span className="text-white font-extrabold">{certificate.from}</span> - <span>{certificate.date}</span>
+                  </h2>
+                </div>
+              );
+            })
+          }
+        </div>
+      </div>
+
+       <footer className=" -mb-10 ">
+        <div className="max-w-4xl mx-auto relative top-5  px-4 border border-white/10 ">
+          {/* Social Links */}
+        
+
+          {/* Copyright */}
+          <p className="text-xs sm:text-sm md:text-base text-slate-500 
+                        flex flex-wrap justify-center items-center gap-2">
+            <span className="opacity-70">©</span>
+            <span className="font-medium text-slate-400">2026</span>
+            <span className="hidden sm:inline text-slate-600">•</span>
+            <a 
+              href="mailto:vatsyramanantsogg@gmail.com" 
+              className="hover:text-cyan-400 transition-colors duration-200 
+                        hover:underline decoration-cyan-500/50 underline-offset-4"
+            >
+              vatsyramanantsogg@gmail.com
+            </a>
+            <span className="text-slate-600">•</span>
+            <span className="font-medium text-slate-300">VatsyRamanantsoa</span>
+          </p>
+
+          
+        </div>
+      </footer>
+    </section>
+  );
+}
+
+
+import { FaWhatsapp } from "react-icons/fa6";
+import profile from "../assets/Profil-SB.png";
+import { FaDownload, FaGithub, FaFacebook, FaLinkedin } from "react-icons/fa";
+
+const iconStyle =
+  "p-3 bg-blue-600/20 text-xl rounded-full transition-all duration-300 hover:text-white hover:bg-gradient-to-r hover:from-blue-500 hover:to-indigo-600 hover:shadow-lg cursor-pointer";
+
+export default function Hero() {
+  return (
+    <section
+      id="acceuil"
+      className="
+        relative 
+        flex flex-col lg:flex-row md:flex-row
+        items-center 
+        justify-center 
+        md:px-5 lg:px-20 
+        py-15 md:py-10 lg:py-60
+        gap-5 md:gap-30  lg:gap-96 
+        md:-mt-70 lg:mt-0
+        w-full
+        min-h-screen
+        overflow-hidden
+      "
+    >
+      {/* Texte */}
+      <div className="
+        space-y-6 lg:space-y-10
+        max-w-lg  md:max-w-xl lg:max-w-3xl  
+        text-center md:text-left 
+        order-2 md:order-1">
+
+        <h2 className="text-2xl  lg:text-5xl md:text-4xl font-bold text-white leading-tight">
+          Bonjour, je suis <br />
+          <span className="text-indigo-400 px-8 whitespace-nowrap">
+            Vatsy Notahiana
+          </span>
+        </h2>
+
+        <p className="
+          text-gray-300 
+            text-sm  md:text-xl 
+            
+            mt-5
+            ">
+          Développeur Web fullstack passionné par la création
+          d'interfaces modernes et performantes.
+        </p>
+
+        <div className="flex flex-col md:flex-row items-center gap-4 justify-center md:justify-start">
+          <a href="/Vatsy-CV.pdf" download="CV-Vatsy.pdf">
+            <button 
+          className="
+            group relative
+            bg-indigo-600 text-white
+            px-6 py-3 rounded-xl
+            font-semibold
+            transition-all duration-300
+            hover:text-white
+            hover:bg-gradient-to-r hover:from-blue-500 hover:to-indigo-600
+            hover:shadow-lg
+            flex items-center justify-center
+            overflow-hidden
+          ">
+          
+
+          <FaDownload className="mr-2 group-hover:-translate-y-1 transition-transform" />
+          Télécharger mon CV
+        </button>
+          </a>
+
+        
+
+        </div>
+
+        {/* Réseaux sociaux */}
+        <div className="  
+          flex justify-center 
+          md:justify-start 
+          space-x-6 md:space-x-10 
+          md:relative md:top-50 md:left-80 
+          lg:top-50 lg:left-155 
+           text-white">
+          <a href="https://github.com/VatsyRamanantsoa" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaGithub size={22} />
+          </a>
+          <a href="" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaLinkedin size={22} />
+          </a>
+          <a href="https://www.facebook.com/vatsy.ramanantsoa.9/" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaFacebook size={22} />
+          </a>
+          <a href="https://wa.me/261349988809" target="_blank" rel="noopener noreferrer" className={iconStyle}>
+            <FaWhatsapp size={22} />
+          </a>
+        </div>
+      </div>
+
+      {/* Image */}
+      <div className="relative flex items-left justify-center  order-1 md:order-1 lg:order-1 ">
+        
+        
+
+        <img
+          src={profile}
+          alt="profil"
+          className="
+            relative z-10 
+            w-30  h-34 lg:min-w-80 lg:min-h-100 
+            md:min-w-60 md:min-h-70 
+            rounded-full 
+            object-contain 
+            border-4 border-slate-900
+            shadow-[0_0_40px_rgba(99,102,241,0.3)] 
+            hover:shadow-[0_0_60px_rgba(99,102,241,0.5)] 
+            hover:scale-105 
+            transition-all duration-500 ease-in-out
+            bg-gradient-to-br from-indigo-600/20 to-cyan-600/10
+            backdrop-blur-sm
+          "
+        />
+      </div>
+    </section>
+  );
+}
+
+import { useState, useEffect } from "react";
+import { FaBars, FaTimes } from "react-icons/fa";
+
+export default function Navbar() {
+  const [activeSection, setActiveSection] = useState("acceuil");
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  // ✅ Gestion du scroll du body quand le menu mobile est ouvert
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.style.overflow = "hidden"; // Bloque le scroll
+    } else {
+      document.body.style.overflow = "unset"; // Réactive le scroll
+    }
+    return () => {
+      document.body.style.overflow = "unset"; // Cleanup
+    };
+  }, [menuOpen]);
+
+  // ✅ Gestion du scroll spy (section active)
+  useEffect(() => {
+    const handleScroll = () => {
+      const sections = ["acceuil", "apropos", "skills", "projets", "certification"];
+      let currentSection = "acceuil";
+
+      sections.forEach((section) => {
+        const element = document.getElementById(section);
+        if (element) {
+          const top = element.offsetTop - 100;
+          if (window.scrollY >= top) {
+            currentSection = section;
+          }
+        }
+      });
+      setActiveSection(currentSection);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const toggleMenu = () => setMenuOpen(!menuOpen);
+
+  const navItemStyle = (section) =>
+    `relative px-4 py-1 rounded-xl transition-all duration-300 cursor-pointer ${
+      activeSection === section
+        ? "text-indigo-400 font-semibold"
+        : "text-gray-300 hover:text-white hover:bg-white/10"
+    }`;
+
+  const handleNavClick = (e, id) => {
+    e.preventDefault();
+    toggleMenu();
+    const section = document.getElementById(id);
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  return (
+    <>
+      <nav className="fixed top-0 left-0 w-50 lg:w-full z-50 flex justify-between items-center px-6 py-4 shadow-lg bg-[#0f172a]/90 backdrop-blur-md border-b border-white/5">
+        
+        {/* Logo */}
+        <h1 className="text-lg md:text-xl font-bold text-white tracking-tight">
+          Vatsy Ramanantsoa
+        </h1>
+
+        {/* Menu Desktop */}
+        <ul className="hidden md:flex gap-6 text-sm lg:text-base">
+          {["acceuil", "apropos", "skills", "projets", "certification"].map((item) => (
+            <li key={item} className={navItemStyle(item)}>
+              <a href={`#${item}`} className="capitalize">
+                {item === "acceuil" ? "Accueil" : item}
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        {/* Hamburger Mobile */}
+        <button 
+          className="md:hidden text-gray-200 hover:text-white text-2xl p-2 z-50 relative"
+          onClick={toggleMenu}
+          aria-label="Menu"
+        >
+          {menuOpen ? <FaTimes /> : <FaBars />}
+        </button>
+      </nav>
+
+      {/* Overlay Mobile */}
+      {menuOpen && (
+        <div className="fixed inset-0 z-[60] md:hidden flex flex-col">
+          
+          {/* Backdrop (Fond sombre) */}
+          <div 
+            className="absolute inset-0 bg-[#0f172a]/98 backdrop-blur-sm"
+            onClick={toggleMenu}
+          />
+
+          {/* Contenu du Menu */}
+          <div className="relative z-10 flex flex-col items-center justify-center w-full h-full px-6">
+            
+            {/* Bouton Fermer (X) */}
+            <button
+              onClick={toggleMenu}
+              className="absolute top-6 right-6 p-3 rounded-full text-gray-400 hover:text-white hover:bg-white/10 transition-colors"
+              aria-label="Fermer le menu"
+            >
+              <FaTimes size={24} />
+            </button>
+
+            {/* Liens de navigation */}
+            <ul className="w-full max-w-sm space-y-3">
+              {[
+                { id: "acceuil", label: "Accueil" },
+                { id: "apropos", label: "À propos" },
+                { id: "skills", label: "Compétences" },
+                { id: "projets", label: "Projets" },
+                { id: "certification", label: "Certification" },
+              ].map((item, index) => (
+                <li
+                  key={item.id}
+                  className={`transform transition-all duration-300 ease-out ${
+                    menuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                  }`}
+                  style={{ transitionDelay: `${index * 75}ms` }}
+                >
+                  <a
+                    href={`#${item.id}`}
+                    onClick={(e) => handleNavClick(e, item.id)}
+                    className={`block w-full py-4 px-6 rounded-2xl text-center text-xl font-medium transition-all duration-200 ${
+                      activeSection === item.id
+                        ? "bg-gradient-to-r from-indigo-600/40 to-cyan-500/40 text-white border border-indigo-500/50 shadow-lg shadow-indigo-500/20"
+                        : "text-gray-300 hover:text-white hover:bg-white/10"
+                    }`}
+                  >
+                    {item.label}
+                    {activeSection === item.id && (
+                      <span className="ml-2 inline-block w-2 h-2 bg-cyan-400 rounded-full animate-pulse" />
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+
+            {/* CTA Button */}
+            <div className="mt-10">
+              <a
+                href="#certification"
+                onClick={(e) => handleNavClick(e, "certification")}
+                className="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-indigo-600 to-cyan-500 rounded-full text-white font-semibold shadow-lg shadow-indigo-500/30 hover:shadow-indigo-500/50 transition-all duration-300 active:scale-95"
+              >
+                Me contacter <FaTimes className="rotate-45" size={14} />
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
+import { FaGraduationCap, FaAward, FaExternalLinkAlt } from "react-icons/fa";
+import ideaPage from "../assets/IDEA.png";
+import Portfolio from "../assets/portfolio.png";
+import EtatCivil from "../assets/EC.png";
+import Cyber from "../assets/cyber.png";
+
+const projects = [
+  {
+    id: 1,
+    title: "Project-IDEA",
+    description: "Siteweb générateur d'idée de projet assisté par IA  pour les développeurs.",
+    image: ideaPage,
+    technologies: ["React", "Tailwind CSS", "Supabase (BaaS)", "Springboot", "Hibernate", "Mistral AI"],
+    demoUrl: "https://projet-idea.vercel.app",
+    type: "demo"
+  },
+  {
+    id: 2,
+    title: "CyberManagerPro",
+    description: "Application tout-en-un pour automatiser la gestion des sessions, la facturation, le stock et les rapports.",
+    image: Cyber,
+    technologies: ["React", "Express", "Sequelize","Mysql","Tailwind CSS"],
+    
+  },
+  
+  
+  {
+    id: 4,
+    title: "Etat Civil",
+    description: "Application pour la collecte de données de l'état civil de l'INSTAT.",
+    image: EtatCivil,
+    technologies: ["React", "Express", "Sequelize","Mysql","Bootstrap 5"]
+
+  },
+  {
+    id: 6,
+    title: "Mon portfolio",
+    image: Portfolio,
+    technologies: ["Reat", "Tailwind CSS"],
+    demoUrl: "https://github.com/VatsyRamanantsoa/Portfolio.git",
+    type: "code"
+  }
+];
+
+export default function Projet() {
+  return (
+    <section 
+      id="projets"
+      className="min-h-screen  py-20 px-4 sm:px-6 lg:px-8"
+    >
+      <div className="max-w-7xl mx-auto">
+        <h1 className="text-4xl md:text-5xl font-bold  text-white mb-16">
+          Mes Projets
+        </h1>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {projects.map((project) => (
+            <div 
+              key={project.id}
+              className=" rounded-2xl  group
+              border border-white/10 
+                rounded-2xl 
+                bg-slate-800/70 backdrop-blur-md  
+                "
+            >
+
+              {/* Image du projet */}
+              <div className="relative h-48  ">
+                <img 
+                  src={project.image} 
+                  alt={project.title}
+                  className="w-full h-full rounded-t-2xl "
+                />
+                <div className="absolute inset-0  bg-opacity-20 group-hover:bg-opacity-40 transition-all duration-300"></div>
+                
+                {/* Overlay avec bouton de démo - visible au hover */}
+                {project.demoUrl && (
+                  <div className="relative left-35 -top-14 inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <a 
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="bg-white text-slate-900 px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-500 hover:text-white transition-all duration-200 transform hover:scale-110 shadow-lg"
+                    >
+                      {project.type === "code" ? "Code":"Demo"}<FaExternalLinkAlt  />
+                    </a>
+                  </div>
+                )}
+              </div>
+              
+              {/* Contenu */}
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-white mb-2">
+                  {project.title}
+                </h3>
+                <p className="text-slate-400 text-sm mb-4 line-clamp-3">
+                  {project.description}
+                </p>
+                
+                {/* Technologies */}
+                <div className="flex flex-wrap gap-2">
+                  {project.technologies.map((tech, index) => (
+                    <span 
+                      key={index}
+                      className="px-3 py-1 text-xs font-medium text-cyan-400 bg-transparent border border-cyan-400 rounded-full hover:bg-cyan-400 hover:text-slate-900 transition-colors duration-200"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+import { 
+  FaCode, 
+  FaLaptopCode, 
+  FaServer, 
+  FaTools,
+  FaJs,
+  FaPython,
+  FaJava,
+  FaPhp,
+  FaReact,
+  FaNodeJs,
+  FaGitAlt,
+  FaGithub,
+  FaFigma,
+  FaHtml5,
+  FaCss3,
+  FaCloud,
+  FaWind
+} from "react-icons/fa";
+import { 
+  SiTypescript, 
+  SiSpringboot, 
+  SiLaravel, 
+  SiRedis, 
+  SiApachekafka,
+  SiMeilisearch
+} from "react-icons/si";
+
+import { SiExpress, SiFastapi, SiAngular } from "react-icons/si";
+
+export default function Skills() {
+  const skillsData = [
+    {
+      title: "Langages de programmation",
+      icon: <FaCode size={24} />,
+      technologies: [
+        { name: "JavaScript", icon: <FaJs className="text-yellow-400" /> },
+        { name: "Python", icon: <FaPython className="text-blue-300" /> },
+        { name: "Java", icon: <FaJava className="text-orange-500" /> },
+        { name: "PHP", icon: <FaPhp className="text-purple-400" /> },
+      ],
+      description: "JavaScript (ES6+), Python, Java et PHP. Solide compréhension des concepts avancés : POO, programmation fonctionnelle, structures de données et algorithmes.",
+      gradient: "from-blue-500/20 to-indigo-500/20",
+      borderColor: "border-white/10 ",
+    },
+    {
+      title: "Frontend Development",
+      icon: <FaLaptopCode size={24} />,
+      technologies: [            
+        { name: "HTML", icon: <FaHtml5 className="text-[#E34F26]" /> },
+        { name: "CSS",  icon: <FaCss3 className="text-[#1572B6]" /> },
+        { name: "React", icon: <FaReact className="text-cyan-400" /> },   
+        { name: "Tailwind CSS", icon: <FaWind className="text-[#38BDF8]" /> },
+      ],
+      description: "React.js. Création d'interfaces modernes, réactives et modulaires avec gestion d'état, routing et architecture propre.",
+      gradient: "from-cyan-500/20 to-blue-500/20",
+      borderColor: "border-white/10 ",
+    },
+    {
+      title: "Backend Development",
+      icon: <FaServer size={24} />,
+      technologies: [
+        { name: "Node.js", icon: <FaNodeJs className="text-green-500" /> },
+        { name: "Express", icon: <SiExpress className="text-gray-400" /> },
+        { name: "Spring Boot", icon: <SiSpringboot className="text-green-400" /> },
+        
+      ],
+      description: "Node.js (Express), Spring Boot. Conception d'API REST sécurisées, authentification, validation des données et architecture Clean.",
+      gradient: "from-green-500/20 to-emerald-500/20",
+      borderColor: "border-white/10 ",
+    },
+    {
+      title: "Outils",
+      icon: <FaTools size={24} />,
+      technologies: [
+        { name: "Git", icon: <FaGitAlt className="text-orange-500" /> },
+        { name: "Github", icon: <FaGithub className="text-gray-300" /> },
+        { name: "Figma", icon: <FaFigma className="text-purple-500" /> },
+        { name: "AWS", icon: <FaCloud className="text-[#FF9900] dark:text-orange-400" /> },
+
+       
+      ],
+      description: " Git, Github. gestion de version, Figma, Amazon Web Service, communication asynchrone et optimisation des performances.",
+      gradient: "from-orange-500/20 to-red-500/20",
+      borderColor: "border-white/10 ",
+    },
+  ];
+
+  return (
+    <section
+      id="skills"
+      className="min-h-screen flex items-center justify-center text-white py-20 px-4 md:px-8  relative overflow-hidden"
+    >
+      {/* Background Glow Effects */}
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-indigo-600/15 rounded-full blur-[128px] -z-10"></div>
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-600/10 rounded-full blur-[128px] -z-10"></div>
+
+      <div className="max-w-7xl mx-auto relative z-10 w-full">
+        {/* ===== TITRE ===== */}
+        <div className="mb-16 text-left">
+          
+          <h2 className="text-2xl lg:text-5xl md:text-4xl font-bold text-white leading-tight">
+            Skills
+          </h2>
+         <p className="text-gray-300 
+            text-sm  md:text-xl 
+            md:max-w-xl
+            mt-5" >
+
+            Technologies et outils que j'utilise pour créer des applications performantes
+          </p>
+        </div>
+
+        {/* ===== GRID DES COMPÉTENCES ===== */}
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
+          {skillsData.map((category, index) => (
+            <div
+              key={index}
+              className={`
+                group relative
+                bg-slate-800/70
+                backdrop-blur-xl
+                border ${category.borderColor}
+                rounded-3xl p-6 md:p-8
+                
+                transition-all duration-300
+              `}
+            >
+              {/* Header avec icône et titre */}
+              <div className="flex items-center gap-4 mb-6">
+                <div className={`
+                  p-3 rounded-2xl 
+                  bg-white/10 
+                  backdrop-blur-md
+                  border border-white/20
+                  text-white
+                  group-hover:scale-110 
+                  transition-transform duration-300
+                `}>
+                  {category.icon}
+                </div>
+                <h3 className="text-xl md:text-2xl font-bold text-white">
+                  {category.title}
+                </h3>
+              </div>
+
+              {/* Badges des technologies */}
+              <div className="flex flex-wrap gap-2 mb-6">
+                {category.technologies.map((tech, techIndex) => (
+                  <div
+                    key={techIndex}
+                    className="
+                      flex items-center gap-2
+                      px-3 py-1.5
+                      bg-slate-700/60
+                      hover:shadow-2xl
+                      hover:-translate-y-1
+                      rounded-full
+                      text-white/80
+                      
+                      text-sm font-medium
+                      transition-all duration-300
+                      hover:shadow-lg
+                      hover:scale-105
+                      cursor-default
+                      hover:text-white
+                    "
+                  >
+                    <span className="text-lg">{tech.icon}</span>
+                    <span>{tech.name}</span>
+                  </div>
+                ))}
+              </div>
+
+              {/* Description */}
+              <div className="
+                p-4
+                bg-slate-900/50
+                backdrop-blur-md
+                rounded-2xl
+                border border-white/10
+              ">
+                <p className="text-gray-300 text-sm leading-relaxed">
+                  {category.description}
+                </p>
+              </div>
+
+              {/* Effet de brillance au hover */}
+              <div className="
+                absolute inset-0 
+                rounded-3xl 
+                opacity-0 
+                group-hover:opacity-100 
+                transition-opacity duration-500 
+                pointer-events-none
+                bg-gradient-to-br from-white/5 to-transparent
+              "></div>
+            </div>
+          ))}
+        </div>
+
+       
+       
+      </div>
+    </section>
+  );
+}
+
+
+import { 
+  FaCode, 
+  FaLaptopCode, 
+  FaServer, 
+  FaTools,
+  FaJs,
+  FaPython,
+  FaJava,
+  FaPhp,
+  FaReact,
+  FaNodeJs,
+  FaGitAlt,
+  FaGithub,
+  FaFigma,
+  FaHtml5,
+  FaCss3,
+  FaCloud,
+  FaWind
+} from "react-icons/fa";
+import { 
+  SiTypescript, 
+  SiSpringboot, 
+  SiLaravel, 
+  SiRedis, 
+  SiApachekafka,
+  SiMeilisearch
+} from "react-icons/si";
+
+import { SiExpress, SiFastapi, SiAngular } from "react-icons/si";
+
+export default function Skills() {
+  const skillsData = [
+    {
+      title: "Langages de programmation",
+      icon: <FaCode size={24} />,
+      technologies: [
+        { name: "JavaScript", icon: <FaJs className="text-yellow-400" /> },
+        { name: "Python", icon: <FaPython className="text-blue-300" /> },
+        { name: "Java", icon: <FaJava className="text-orange-500" /> },
+        { name: "PHP", icon: <FaPhp className="text-purple-400" /> },
+      ],
+      description: "JavaScript (ES6+), Python, Java et PHP. Solide compréhension des concepts avancés : POO, programmation fonctionnelle, structures de données et algorithmes.",
+      gradient: "from-blue-500/20 to-indigo-500/20",
+      borderColor: "border-white/10 ",
+    },
+    {
+      title: "Frontend Development",
+      icon: <FaLaptopCode size={24} />,
+      technologies: [            
+        { name: "HTML", icon: <FaHtml5 className="text-[#E34F26]" /> },
+        { name: "CSS",  icon: <FaCss3 className="text-[#1572B6]" /> },
+        { name: "React", icon: <FaReact className="text-cyan-400" /> },   
+        { name: "Tailwind CSS", icon: <FaWind className="text-[#38BDF8]" /> },
+      ],
+      description: "React.js. Création d'interfaces modernes, réactives et modulaires avec gestion d'état, routing et architecture propre.",
+      gradient: "from-cyan-500/20 to-blue-500/20",
+      borderColor: "border-white/10 ",
+    },
+    {
+      title: "Backend Development",
+      icon: <FaServer size={24} />,
+      technologies: [
+        { name: "Node.js", icon: <FaNodeJs className="text-green-500" /> },
+        { name: "Express", icon: <SiExpress className="text-gray-400" /> },
+        { name: "Spring Boot", icon: <SiSpringboot className="text-green-400" /> },
+        
+      ],
+      description: "Node.js (Express), Spring Boot. Conception d'API REST sécurisées, authentification, validation des données et architecture Clean.",
+      gradient: "from-green-500/20 to-emerald-500/20",
+      borderColor: "border-white/10 ",
+    },
+    {
+      title: "Outils",
+      icon: <FaTools size={24} />,
+      technologies: [
+        { name: "Git", icon: <FaGitAlt className="text-orange-500" /> },
+        { name: "Github", icon: <FaGithub className="text-gray-300" /> },
+        { name: "Figma", icon: <FaFigma className="text-purple-500" /> },
+        { name: "AWS", icon: <FaCloud className="text-[#FF9900] dark:text-orange-400" /> },
+
+       
+      ],
+      description: " Git, Github. gestion de version, Figma, Amazon Web Service, communication asynchrone et optimisation des performances.",
+      gradient: "from-orange-500/20 to-red-500/20",
+      borderColor: "border-white/10 ",
+    },
+  ];
+
+  return (
+    <section
+      id="skills"
+      className="min-h-screen flex items-center justify-center text-white py-20 px-4 md:px-8  relative overflow-hidden"
+    >
+      {/* Background Glow Effects */}
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-indigo-600/15 rounded-full blur-[128px] -z-10"></div>
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-600/10 rounded-full blur-[128px] -z-10"></div>
+
+      <div className="max-w-7xl mx-auto relative z-10 w-full">
+        {/* ===== TITRE ===== */}
+        <div className="mb-16 text-left">
+          
+          <h2 className="text-2xl lg:text-5xl md:text-4xl font-bold text-white leading-tight">
+            Skills
+          </h2>
+         <p className="text-gray-300 
+            text-sm  md:text-xl 
+            md:max-w-xl
+            mt-5" >
+
+            Technologies et outils que j'utilise pour créer des applications performantes
+          </p>
+        </div>
+
+        {/* ===== GRID DES COMPÉTENCES ===== */}
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
+          {skillsData.map((category, index) => (
+            <div
+              key={index}
+              className={`
+                group relative
+                bg-slate-800/70
+                backdrop-blur-xl
+                border ${category.borderColor}
+                rounded-3xl p-6 md:p-8
+                
+                transition-all duration-300
+              `}
+            >
+              {/* Header avec icône et titre */}
+              <div className="flex items-center gap-4 mb-6">
+                <div className={`
+                  p-3 rounded-2xl 
+                  bg-white/10 
+                  backdrop-blur-md
+                  border border-white/20
+                  text-white
+                  group-hover:scale-110 
+                  transition-transform duration-300
+                `}>
+                  {category.icon}
+                </div>
+                <h3 className="text-xl md:text-2xl font-bold text-white">
+                  {category.title}
+                </h3>
+              </div>
+
+              {/* Badges des technologies */}
+              <div className="flex flex-wrap gap-2 mb-6">
+                {category.technologies.map((tech, techIndex) => (
+                  <div
+                    key={techIndex}
+                    className="
+                      flex items-center gap-2
+                      px-3 py-1.5
+                      bg-slate-700/60
+                      hover:shadow-2xl
+                      hover:-translate-y-1
+                      rounded-full
+                      text-white/80
+                      
+                      text-sm font-medium
+                      transition-all duration-300
+                      hover:shadow-lg
+                      hover:scale-105
+                      cursor-default
+                      hover:text-white
+                    "
+                  >
+                    <span className="text-lg">{tech.icon}</span>
+                    <span>{tech.name}</span>
+                  </div>
+                ))}
+              </div>
+
+              {/* Description */}
+              <div className="
+                p-4
+                bg-slate-900/50
+                backdrop-blur-md
+                rounded-2xl
+                border border-white/10
+              ">
+                <p className="text-gray-300 text-sm leading-relaxed">
+                  {category.description}
+                </p>
+              </div>
+
+              {/* Effet de brillance au hover */}
+              <div className="
+                absolute inset-0 
+                rounded-3xl 
+                opacity-0 
+                group-hover:opacity-100 
+                transition-opacity duration-500 
+                pointer-events-none
+                bg-gradient-to-br from-white/5 to-transparent
+              "></div>
+            </div>
+          ))}
+        </div>
+
+       
+       
+      </div>
+    </section>
+  );
+}

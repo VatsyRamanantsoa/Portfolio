@@ -16,7 +16,7 @@ export default function Certification() {
   return (
     <section 
       id="certification"
-      className="min-h-screen flex flex-col bg-slate-900 py-20 px-4 sm:px-6 lg:px-8 "
+      className="min-h-screen flex flex-col  py-20 px-4 sm:px-6 lg:px-8 "
     >
       <div className="max-w-7xl mx-auto flex-1">
         <h1 className="section-title text-4xl md:text-5xl font-bold  text-white mb-16">
@@ -61,9 +61,31 @@ export default function Certification() {
         </div>
       </div>
 
-       <footer className="-mb-10 text-center  py-1 text-lg font-medium text-slate-500 border slate-500 rounded-2xl  max-w-250">
-          <p>2026 - vatsyramanantsogg@gmail.com - VatsyRamanantsoa</p>
-        </footer>
+       <footer className=" -mb-10 ">
+        <div className="max-w-4xl mx-auto relative top-5  px-4 border border-white/10 rounded-2xl py-4 flex flex-col items-center gap-4">
+          {/* Social Links */}
+        
+
+          {/* Copyright */}
+          <p className="text-xs sm:text-sm md:text-base text-slate-500 
+                        flex flex-wrap justify-center items-center gap-2">
+            <span className="opacity-70">©</span>
+            <span className="font-medium text-slate-400">2026</span>
+            <span className="hidden sm:inline text-slate-600">•</span>
+            <a 
+              href="mailto:vatsyramanantsogg@gmail.com" 
+              className="hover:text-cyan-400 transition-colors duration-200 
+                        hover:underline decoration-cyan-500/50 underline-offset-4"
+            >
+              vatsyramanantsogg@gmail.com
+            </a>
+            <span className="text-slate-600">•</span>
+            <span className="font-medium text-slate-300">VatsyRamanantsoa</span>
+          </p>
+
+          
+        </div>
+      </footer>
     </section>
   );
 }

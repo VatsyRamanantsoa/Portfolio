@@ -20,8 +20,7 @@ const projects = [
     description: "Application tout-en-un pour automatiser la gestion des sessions, la facturation, le stock et les rapports.",
     image: Cyber,
     technologies: ["React", "Express", "Sequelize","Mysql","Tailwind CSS"],
-    demoUrl: "https://githu.com/VatsyRamanantsoa/Cyber.gi",
-    type: "code"
+    
   },
   
   
@@ -38,7 +37,7 @@ const projects = [
     title: "Mon portfolio",
     image: Portfolio,
     technologies: ["Reat", "Tailwind CSS"],
-    demoUrl: "https://githu.com/VatsyRamanantsoa/Portfolio.git",
+    demoUrl: "https://github.com/VatsyRamanantsoa/Portfolio.git",
     type: "code"
   }
 ];
@@ -47,7 +46,7 @@ export default function Projet() {
   return (
     <section 
       id="projets"
-      className="min-h-screen bg-slate-900 py-20 px-4 sm:px-6 lg:px-8"
+      className="min-h-screen  py-20 px-4 sm:px-6 lg:px-8"
     >
       <div className="max-w-7xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold  text-white mb-16">
