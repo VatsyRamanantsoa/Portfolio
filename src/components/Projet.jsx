@@ -11,14 +11,17 @@ const projects = [
     description: "Siteweb générateur d'idée de projet assisté par IA  pour les développeurs.",
     image: ideaPage,
     technologies: ["React", "Tailwind CSS", "Supabase (BaaS)", "Springboot", "Hibernate", "Mistral AI"],
-    demoUrl: "https://projet-idea.vercel.app"
+    demoUrl: "https://projet-idea.vercel.app",
+    type: "demo"
   },
   {
     id: 2,
     title: "CyberManagerPro",
     description: "Application tout-en-un pour automatiser la gestion des sessions, la facturation, le stock et les rapports.",
     image: Cyber,
-    technologies: ["React", "Express", "Sequelize","Mysql","Tailwind CSS"]
+    technologies: ["React", "Express", "Sequelize","Mysql","Tailwind CSS"],
+    demoUrl: "https://githu.com/VatsyRamanantsoa/Cyber.gi",
+    type: "code"
   },
   
   
@@ -27,14 +30,16 @@ const projects = [
     title: "Etat Civil",
     description: "Application pour la collecte de données de l'état civil de l'INSTAT.",
     image: EtatCivil,
-        technologies: ["React", "Express", "Sequelize","Mysql","Bootstrap 5"]
+    technologies: ["React", "Express", "Sequelize","Mysql","Bootstrap 5"]
 
   },
   {
     id: 6,
     title: "Mon portfolio",
     image: Portfolio,
-    technologies: ["Reat", "Tailwind CSS"]
+    technologies: ["Reat", "Tailwind CSS"],
+    demoUrl: "https://githu.com/VatsyRamanantsoa/Portfolio.git",
+    type: "code"
   }
 ];
 
@@ -71,14 +76,14 @@ export default function Projet() {
                 
                 {/* Overlay avec bouton de démo - visible au hover */}
                 {project.demoUrl && (
-                  <div className="relative left-40 -top-14 inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <div className="relative left-35 -top-14 inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <a 
                       href={project.demoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="bg-white text-slate-900 px-4 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-500 hover:text-white transition-all duration-200 transform hover:scale-110 shadow-lg"
+                      className="bg-white text-slate-900 px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-500 hover:text-white transition-all duration-200 transform hover:scale-110 shadow-lg"
                     >
-                      <FaExternalLinkAlt  />
+                      {project.type === "code" ? "Code":"Demo"}<FaExternalLinkAlt  />
                     </a>
                   </div>
                 )}

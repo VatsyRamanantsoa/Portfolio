@@ -16,9 +16,9 @@ export default function Certification() {
   return (
     <section 
       id="certification"
-      className="min-h-screen bg-slate-900 py-20 px-4 sm:px-6 lg:px-8"
+      className="min-h-screen flex flex-col bg-slate-900 py-20 px-4 sm:px-6 lg:px-8 "
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto flex-1">
         <h1 className="section-title text-4xl md:text-5xl font-bold  text-white mb-16">
           CERTIFICATION 
         </h1>
@@ -60,6 +60,10 @@ export default function Certification() {
           }
         </div>
       </div>
+
+       <footer className="-mb-10 text-center  py-1 text-lg font-medium text-slate-500 border slate-500 rounded-2xl  max-w-250">
+          <p>2026 - vatsyramanantsogg@gmail.com - VatsyRamanantsoa</p>
+        </footer>
     </section>
   );
 }

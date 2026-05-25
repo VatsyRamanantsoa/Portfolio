@@ -39,7 +39,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-10 py-4 shadow-xl bg-[#0f172a]/80 backdrop-blur-md">
+    <nav className="fixed top-0 left-0 w-32  lg:w-full z-50 flex justify-between items-center px-6 md:px-10 py-4 shadow-xl bg-[#0f172a]/80 backdrop-blur-md">
       {/* Logo */}
       <h1 className="text-xs md:text-base lg:text-xl font-bold text-white mask-radial-to-fuchsia-100">
         Vatsy Ramanantsoa

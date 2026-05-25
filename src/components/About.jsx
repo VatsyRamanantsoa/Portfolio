@@ -41,10 +41,8 @@ export default function About() {
                 bg-slate-800/70 backdrop-blur-md 
                 border border-white/10 
                 rounded-2xl p-8 
-                shadow-lg 
-                hover:shadow-indigo-500/20 
-                hover:shadow-2xl
-                transition-all duration-300">                       
+                group-hover:scale-110 
+                transition-transform duration-300">                       
 
           {/* ===== EDUCATION ===== */}
              <div className="lg:ml-5">
