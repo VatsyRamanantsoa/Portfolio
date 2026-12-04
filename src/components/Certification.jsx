@@ -1,4 +1,3 @@
-import { FaPhone, FaMapMarker, FaEnvelope, FaMapMarked, FaMapMarkedAlt, FaMagento, FaMailchimp, FaPaperPlane, FaLinkedin, FaGithub, FaFacebook } from "react-icons/fa";
 import { FaCircleCheck } from "react-icons/fa6";
 import Cert_1fc5e2588f1e from "../assets/Certificat.png"; // Ajustez le chemin selon votre structure
 import Formation1 from "../assets/CertificatODC1.png" ; // Ajustez le chemin selon votre structure
