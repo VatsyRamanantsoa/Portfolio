@@ -63,9 +63,10 @@ export default function Skills() {
         { name: "Node.js", icon: <FaNodeJs className="text-green-500" /> },
         { name: "Express", icon: <SiExpress className="text-gray-400" /> },
         { name: "Spring Boot", icon: <SiSpringboot className="text-green-400" /> },
+        { name: "Laravel", icon: <SiLaravel className="text-red-400" /> },
         
       ],
-      description: "Node.js (Express), Spring Boot. Conception d'API REST sécurisées, authentification, validation des données et architecture Clean.",
+      description: "Node.js (Express), Spring Boot. Laravel, Conception d'API REST sécurisées, authentification, validation des données et architecture Clean.",
       gradient: "from-green-500/20 to-emerald-500/20",
       borderColor: "border-white/10 ",
     },

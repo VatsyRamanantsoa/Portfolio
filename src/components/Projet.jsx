@@ -3,7 +3,8 @@ import ideaPage from "../assets/IDEA.png";
 import Portfolio from "../assets/portfolio.png";
 import EtatCivil from "../assets/EC.png";
 import Cyber from "../assets/cyber.png";
-
+import ContôleLegalité from "../assets/ContôleLegalité.png";
+import Skillshare from "../assets/skillshare.png";
 const projects = [
   {
     id: 1,
@@ -25,20 +26,48 @@ const projects = [
   
   
   {
-    id: 4,
+    id: 3,
     title: "Etat Civil",
     description: "Application pour la collecte de données de l'état civil de l'INSTAT.",
     image: EtatCivil,
     technologies: ["React", "Express", "Sequelize","Mysql","Bootstrap 5"]
 
   },
+
+  
   {
-    id: 6,
+    id: 4,
     title: "Mon portfolio",
     image: Portfolio,
-    technologies: ["Reat", "Tailwind CSS"],
+    technologies: ["React", "Tailwind CSS"],
     demoUrl: "https://github.com/VatsyRamanantsoa/Portfolio.git",
     type: "code"
+  },
+
+  {
+    id: 5,
+    title: "CDL",
+    description: "Système informatisé pour le contrôle de Légalité  des Colléctivité Territorial Décentralié au sein de la Préfecture de Fianarantsoa.",
+    image: ContôleLegalité,
+    technologies: ["React", "Express", "Sequelize","Postgres","Tailwind CSS", "API Gemini"]
+
+  },
+  /* ---------------------------------------------------------
+     NOUVEAU PROJET : copie ce bloc, colle-le ci-dessus et
+     change seulement le contenu (rien d'autre à toucher).
+     - image : ajoute ton image dans src/assets/ et importe-la
+       en haut du fichier (ex: import MonImage from "../assets/mon.png")
+     - demoUrl : lien du site ou du dépôt GitHub
+     - type : "demo" (bouton Demo) ou "code" (bouton Code)
+     - sans demoUrl, pas de bouton affiché
+  --------------------------------------------------------- */
+  {
+    id: 7,
+    title: "Skillshare",
+    description: "Application web de partage de compétences.",
+    image: Skillshare,
+    technologies: ["Laravel", "Tailwind CSS" , "Postgres"],
+    type: "demo"
   }
 ];
 

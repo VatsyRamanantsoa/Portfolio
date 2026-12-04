@@ -1,6 +1,8 @@
 import { FaPhone, FaMapMarker, FaEnvelope, FaMapMarked, FaMapMarkedAlt, FaMagento, FaMailchimp, FaPaperPlane, FaLinkedin, FaGithub, FaFacebook } from "react-icons/fa";
 import { FaCircleCheck } from "react-icons/fa6";
 import Cert_1fc5e2588f1e from "../assets/Certificat.png"; // Ajustez le chemin selon votre structure
+import Formation1 from "../assets/CertificatODC1.png" ; // Ajustez le chemin selon votre structure
+
 
 const certificatesData = [
     {
@@ -9,6 +11,21 @@ const certificatesData = [
         date: "Mar 2026",
         link: "https://www.hackerrank.com/certificates/1fc5e2588f1e",
         img: Cert_1fc5e2588f1e
+    },
+    /* ---------------------------------------------------------
+       NOUVELLE CERTIFICATION : copie ce bloc, colle-le ci-dessus
+       et change seulement le contenu (rien d'autre à toucher).
+       - img : ajoute l'image du certificat dans src/assets/ et
+         importe-la en haut du fichier
+           (ex: import Cert_New from "../assets/mon-cert.png")
+       - link : lien de vérification du certificat
+    --------------------------------------------------------- */
+    {
+        title: "L'architecture, le fonctionnement et les usages du cloud",
+        from: "Orange Digital Club Fianarantsoa ",
+        date: "Mai 2026",
+        link: "certificats/FormationCloud.pdf",
+        img: Formation1
     },
 ];
 
